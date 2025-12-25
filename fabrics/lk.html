@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет | F&D</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/lk.css">
+</head>
+<body>
+    <!-- ВЕРХНЯЯ ШАПКА -->
+    <header class="top-header">
+        <div class="header-container">
+            <div class="header-left">
+                <button class="menu-toggle" id="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <a href="#" class="header-logo">
+                    <span class="logo-text">F&D</span>
+                </a>
+            </div>
+
+            <div class="header-search">
+                <div class="search-container">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Найти на F&D" id="global-search">
+                    <button class="search-btn">Найти</button>
+                </div>
+            </div>
+
+            <div class="header-right">
+                <a href="#" class="header-icon" title="Избранное">
+                    <i class="far fa-heart"></i>
+                    <span class="icon-badge">3</span>
+                </a>
+                <a href="#" class="header-icon" title="Корзина">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="icon-badge">5</span>
+                </a>
+                <a href="#" class="header-icon create-store" title="Создать магазин" id="create-store-btn">
+                    <i class="fas fa-store"></i>
+                
+                <div class="user-dropdown">
+                    <button class="user-btn">
+                        <div class="user-avatar-small">П</div>
+                        <span>Пользователь</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="#"><i class="fas fa-user"></i> Профиль</a>
+                        <a href="#"><i class="fas fa-cog"></i> Настройки</a>
+                        <a href="#"><i class="fas fa-question-circle"></i> Помощь</a>
+                        <div class="dropdown-divider"></div>
+                        <a href="#"><i class="fas fa-sign-out-alt"></i> Выйти</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ -->
+    <div class="main-wrapper">
+        <!-- БОКОВОЕ МЕНЮ -->
+        <aside class="sidebar" id="sidebar">
+            <!-- КОШЕЛЁК -->
+            <div class="wallet-section compact">
+                <div class="wallet-balance">
+                    <div class="wallet-label">
+                        <i class="fas fa-wallet"></i>
+                        <span>Кошелёк</span>
+                    </div>
+                    <div class="wallet-actions">
+                        <span class="balance-amount">300 ₽</span>
+                        <button class="btn-topup small" id="topup-btn">
+                            <i class="fas fa-plus"></i> Пополнить
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ПОЛЬЗОВАТЕЛЬ -->
+            <div class="user-category">
+                <i class="fas fa-user-circle fa-lg"></i>
+                <span>Пользователь</span>
+            </div>
+
+            <!-- ФИНАНСЫ -->
+            <div class="menu-category-title">
+                <span>Финансы</span>
+            </div>
+            
+            <a href="#" class="menu-item submenu" data-section="payments">
+                <span>Способы оплаты</span>
+            </a>
+            <a href="#" class="menu-item submenu" data-section="details">
+                <span>Реквизиты</span>
+            </a>
+
+            <!-- УПРАВЛЕНИЕ -->
+            <div class="menu-category-title">
+                <span>Управление</span>
+            </div>
+            
+            <a href="#" class="menu-item submenu" data-section="settings">
+                <span>Настройки</span>
+            </a>
+            <a href="#" class="menu-item submenu" data-section="devices">
+                <span>Ваши устройства</span>
+            </a>
+
+            <!-- ОСНОВНЫЕ ВКЛАДКИ -->
+            <div class="simple-tabs">
+                <a href="#" class="simple-tab active" id="tab-purchases">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span>Покупки</span>
+                </a>
+                <a href="#" class="simple-tab" id="tab-orders">
+                    <i class="fas fa-clipboard-list"></i>
+                    <span>Заказы</span>
+                </a>
+            </div>
+
+            <!-- ПРОФИЛЬ -->
+
+        </aside>
+
+        <!-- ОСНОВНАЯ ОБЛАСТЬ -->
+        <main class="main-content">
+            <header class="content-header">
+                <h1 id="page-title">Покупки</h1>
+            </header>
+
+            <!-- ЗАКАЗЫ -->
+            <section class="orders-grid" id="orders-section">
+                <div class="order-card">
+                    <div class="order-header">
+                        <span class="order-id">Заказ 1</span>
+                    </div>
+                    <div class="order-date">25 декабря 2025</div>
+                    <div class="order-footer">
+                        <div class="order-total">
+                            <span>Итого:</span>
+                            <span class="total-amount">2 550 ₽</span>
+                        </div>
+                        <button class="btn-pay" id="pay-btn">Оплатить</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ТОВАРЫ -->
+            <section class="products-grid" id="products-section" style="display: none;">
+                <div class="product-card">
+                    <div class="product-info">
+                        <h3>Товар</h3>
+                        <p class="product-description">Описание</p>
+                        <div class="product-price">1500 р</div>
+                        <button class="btn-buy" id="buy-btn">Купить снова</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ПУСТОЕ СОСТОЯНИЕ -->
+            <div class="empty-state" id="empty-state" style="display: none;">
+                <i class="fas fa-shopping-bag fa-3x"></i>
+                <h3>Здесь пока пусто</h3>
+                <p>Начните покупки, чтобы здесь появились ваши товары</p>
+                <button class="btn-primary" id="shop-btn">Перейти в магазин</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="./scripts/lk.js"></script>
+</body>
+</html>
