@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F&D - Личный кабинет</title>
+    <link rel="stylesheet" href="styles/lk.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <!-- Логотип -->
+        <img class="logo" src="/images/F&D.svg" alt="Fabrics & Details - логотип">
+        <!-- Поисковая строка -->
+        <div class="search__products-container">
+            <input type="text" class="product__search" name="product__search" placeholder="Найти на F&D"
+                aria-label="Поиск товаров">
+        </div>
+        
+        <div class="menu">
+        <button class="menu__btn">
+            <svg class="menu__btn-img" viewBox="0 0 24 24" width="24" height="24">
+            <path fill="currentColor" d="M12 3L4 9v12h16V9l-8-6zm6 16h-4v-6h-4v6H6v-9l6-4.5 6 4.5v9z"/>
+            </svg>
+            <span class="menu__btn-text">Создать магазин</span>
+        </button>
+
+        <button class="menu__btn menu__btn-login">
+            <svg class="menu__btn-img" viewBox="0 0 24 24" width="24" height="24">
+            <path fill="currentColor" d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+            </svg>
+            <span class="menu__btn-text">Войти</span>
+        </button>
+
+        <button class="menu__btn menu__btn-cart" onclick="window.location.href='/cart.html'">
+            <svg class="menu__btn-img" viewBox="0 0 24 24" width="24" height="24">
+            <path fill="currentColor" d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/>
+            </svg>
+            <span class="menu__btn-text">Корзина</span>
+        </button>
+        </div>
+        
+    </header>
+
+    <!-- Основной контент -->
+    <main class="main-container">
+        <!-- Левая колонка -->
+        <div class="left-sidebar">
+            <!-- Кошелек -->
+            <div class="card wallet">
+                <h2>Кошелёк</h2>
+                <div class="balance">300 ₽</div>
+                <button class="btn btn-primary">Пополнить</button>
+            </div>
+            
+            <!-- Пользователь -->
+            <div class="card user-menu">
+                <div class="user-header">
+                    <i class="fas fa-user-circle user-icon"></i>
+                    <h2>Пользователь</h2>
+                </div>
+                <ul class="user-links">
+                <li class="text-only"><i class="fas fa-wallet"></i> Финансы</li>
+                
+                <!-- Добавляем onclick для каждой кнопки -->
+                <li class="orange-btn" onclick="showTab('payment')">
+                    <i class="fas fa-credit-card"></i> Способы оплаты
+                </li>
+                
+                <li class="orange-btn" onclick="showTab('requisites')">
+                    <i class="fas fa-file-invoice"></i> Реквизиты
+                </li>
+                
+                <li class="text-only"><i class="fas fa-cog"></i> Управление</li>
+                
+                <li class="orange-btn" onclick="showTab('settings')">
+                    <i class="fas fa-sliders-h"></i> Настройки
+                </li>
+                
+                <li class="orange-btn" onclick="showTab('devices')">
+                    <i class="fas fa-laptop"></i> Ваши устройства
+                </li>
+            </ul>
+            </div>
+        </div>
+
+        <!-- Центральная часть -->
+        <div class="main-content">
+            <!-- Покупки -->
+            <div class="card orders">
+                <div class="orders-header">
+                    <h2>Покупки</h2>
+                    <a href="#" class="view-all">Все ></a>
+                </div>
+                <div class="orders-content">
+                    <div class="order-category">
+                        <h3>Товар</h3>
+                    </div>                  
+                </div>
+            </div>
+            
+            <!-- Заказы -->
+            <div class="card orders">
+                <div class="orders-header">
+                    <h2>Популярные товары</h2>
+                    <a href="#" class="view-all">Все ></a>
+                </div>
+                <div class="orders-content">
+                    <div class="order-category">
+                        <h3>Товар</h3>
+                    </div>                  
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,298 @@
+/* Общие стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF2F2;;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Шапка */
+.header {
+    position: relative;
+    height: 127px;
+    background-color: #671111;
+    display: flex;
+    align-items: center;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Логотип */
+.logo {
+    block-size: 58px;
+    inline-size: 150px;
+    margin-inline-start: 50px;
+}
+/* Поиск */
+.search__products-container {
+    margin-inline-start: 180px;
+    display: flex;
+    align-items: center;
+}
+
+.product__search {
+    block-size: 62px;
+    inline-size: 656px;
+    border: 3px solid #671111;
+    border-radius: 33px;
+    /*color: #A2A2A2;*/
+    font-size: 22px;
+    padding-inline-start: 20px;
+}
+
+/* Кнопки в шапке */
+.menu {
+    display: flex;
+    flex-direction: row;
+    margin-inline-start: 185px;
+    margin-block-start: -5px;
+    align-items: center;
+}
+
+.menu__btn {
+    block-size: 60px;
+    inline-size: 65px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.menu__btn-img {
+    block-size: 44px;
+    inline-size: 44px;
+    color: white;
+}
+
+.menu__btn-cart.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    block-size: 70px;
+    border-radius: 8px;
+}
+
+/* Стиль для всех кнопок корзины как ссылок */
+.menu__btn-cart {
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.menu__btn-text {
+    color: white;
+}
+
+/* Основной контейнер */
+.main-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+    gap: 20px;
+    background-color: #FFF2F2;
+}
+
+/* Левая колонка */
+.left-sidebar {
+    flex: 0 0 300px;
+    
+}
+
+/* Центральная часть */
+.main-content {
+    flex: 1;
+}
+
+/* Карточки */
+.card {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Кошелек */
+.wallet h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #2D2D2D;
+    text-align: center
+}
+
+.balance {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 15px 0;
+    
+}
+
+.btn-primary {
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    width: 100%;
+    background-color: #B73131;
+
+}
+
+/* Меню пользователя */
+.user-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.user-icon {
+    font-size: 24px;
+    color: #666;
+}
+
+.user-links {
+    list-style: none;
+}
+
+.user-links li {
+    padding: 12px;
+    margin: 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 8px;
+}
+
+/* Для некликабельных элементов */
+.user-links li.non-clickable {
+    cursor: default !important;
+    color: #555 !important;
+}
+
+.user-links li.non-clickable:hover {
+    color: #555 !important;
+    background-color: transparent !important;
+    
+}
+.user-links li.orange-btn {
+    background-color: #FB5959; 
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+    border: none;
+    transition: all 0.2s;
+}
+.user-links li.orange-btn i {
+    color: white;
+}
+.user-links li:last-child {
+    border-bottom: none;
+}
+
+
+.user-links i {
+    width: 20px;
+    color: #999;
+}
+
+/* Блоки, которые видны */
+.active-tab {
+    display: block;
+}
+
+/* Блоки, которые скрыты */
+.hidden-tab {
+    display: none;
+}
+
+/* Общие стили для всех блоков-вкладок */
+.card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Заказы */
+.orders-header  {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+
+
+.view-all:hover {
+    text-decoration: underline;
+}
+
+.orders-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.order-category {
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+}
+
+.order-category h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #666;
+}
+
+/* Покупки */
+.purchases h2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Адаптивность */
+@media (max-width: 992px) {
+    .main-container {
+        flex-direction: column;
+    }
+    
+    .left-sidebar {
+        flex: 1;
+    }
+    
+    .header-buttons {
+        min-width: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .search {
+        max-width: 100%;
+        margin: 0;
+    }
+    
+    .header-buttons {
+        width: 100%;
+        justify-content: center;
+    }
+}
